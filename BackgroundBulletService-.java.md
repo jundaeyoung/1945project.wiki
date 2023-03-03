@@ -1,7 +1,9 @@
 <details markdown="1">
 <summary>BackgroundBulletService .java</summary>
-```
-package project_list;
+
+
+
+```package project_list;
 
 import java.awt.Color;
 import java.awt.image.BufferedImage;

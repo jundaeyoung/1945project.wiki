@@ -8,18 +8,7 @@
 
 
 
-
-'''
-
-
-
-
-
-
-
-
-
-package project_list;
+```package project_list;
 
 import java.awt.Graphics;
 
@@ -74,4 +63,4 @@ public class Score extends JFrame {
 	}
 
 }
-'''
+```

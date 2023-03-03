@@ -1,7 +1,10 @@
 <details markdown="1">
 <summary>Life .java</summary>
-'''
-package project_list;
+
+
+
+
+```package project_list;
 
 import java.awt.FlowLayout;
 
@@ -46,4 +49,4 @@ public class Life extends JLabel {
 	}
 }
 
-'''
+```

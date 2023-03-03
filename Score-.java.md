@@ -1,5 +1,14 @@
 <details markdown="1">
 <summary>Score .java</summary>
+
+
+
+
+
+
+
+
+
 '''
 
 

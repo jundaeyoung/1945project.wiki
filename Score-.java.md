@@ -1,6 +1,15 @@
 <details markdown="1">
 <summary>Score .java</summary>
 '''
+
+
+
+
+
+
+
+
+
 package project_list;
 
 import java.awt.Graphics;

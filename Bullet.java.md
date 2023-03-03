@@ -1,5 +1,8 @@
 <details markdown="1">
 <summary>Bullet.java</summary>
+
+
+
 ```package project_list;
 
 import javax.swing.ImageIcon;

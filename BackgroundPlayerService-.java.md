@@ -1,8 +1,10 @@
 <details markdown="1">
 <summary>BackgroundPlayerService .java</summary>
 
-'''
-package project_list;
+
+
+
+```package project_list;
 
 import java.awt.Color;
 import java.awt.image.BufferedImage;
@@ -75,4 +77,4 @@ public class BackgroundPlayerService implements Runnable {
       }
    }
 }// end
-'''
+```

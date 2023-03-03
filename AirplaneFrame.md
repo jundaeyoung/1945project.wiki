@@ -1,3 +1,7 @@
+<details markdown="1">
+<summary>Enemy.java</summary>
+
+'''
 package project_list;
 
 import java.awt.Color;
@@ -882,3 +886,4 @@ public class AirplaneFrame extends JFrame {
 	}
 
 }
+'''

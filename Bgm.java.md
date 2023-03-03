@@ -1,7 +1,9 @@
 <details markdown="1">
 <summary>Bgm.java</summary>
-'''
-package project_list;
+
+
+
+```package project_list;
 
 import java.io.File;
 import java.io.IOException;
@@ -32,4 +34,4 @@ public class Bgm {
 	}
 }
 
-'''
+```

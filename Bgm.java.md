@@ -1,5 +1,5 @@
 <details markdown="1">
-<summary>Bgm .java</summary>
+<summary>Bgm.java</summary>
 '''
 package project_list;
 

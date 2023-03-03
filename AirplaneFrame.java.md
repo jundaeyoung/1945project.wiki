@@ -1,6 +1,9 @@
 <details markdown="1">
 <summary>AirplaneFrame.java</summary>
 
+
+
+
 '''package project_list;
 
 import java.awt.Color;

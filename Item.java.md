@@ -1,7 +1,8 @@
 <details markdown="1">
 <summary>Item .java</summary>
-'''
-package project_list;
+
+
+```package project_list;
 
 import java.util.Random;
 import java.util.Timer;
@@ -175,4 +176,4 @@ public class Item extends JLabel implements Moveable {
 	}
 }
 
-'''
+```

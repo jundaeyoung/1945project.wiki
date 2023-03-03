@@ -1,7 +1,6 @@
 <details markdown="1">
 <summary>Bullet.java</summary>
-'''
-package project_list;
+```package project_list;
 
 import javax.swing.ImageIcon;
 import javax.swing.JLabel;
@@ -213,4 +212,4 @@ public class Bullet extends JLabel implements Moveable {
 	}
 
 }
-'''
+```
